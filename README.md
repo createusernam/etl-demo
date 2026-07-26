@@ -65,6 +65,8 @@ init_schema → extract → transform → load → validate
 
 ## Product Analytics Interview Notebook
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/createusernam/etl-demo/blob/master/notebooks/product_analytics_interview_examples.ipynb)
+
 `notebooks/product_analytics_interview_examples.ipynb` contains synthetic,
 step-by-step banking examples for:
 
