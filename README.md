@@ -62,3 +62,17 @@ python -m etl.pipeline
 ```
 init_schema → extract → transform → load → validate
 ```
+
+## Product Analytics Interview Notebook
+
+`notebooks/product_analytics_interview_examples.ipynb` contains synthetic,
+step-by-step banking examples for:
+
+- two-proportion A/B testing and confidence intervals;
+- sample-size estimation and Sample Ratio Mismatch;
+- CRM funnel metrics and incremental effect;
+- scenario forecasting;
+- SQL-segment data-quality waterfalls.
+
+The notebook uses synthetic data only. It demonstrates calculation methods and
+does not claim results from any employer.
